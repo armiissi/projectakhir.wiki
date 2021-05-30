@@ -15,8 +15,12 @@ Minggu keenam-ketujuh:
 -Push ke github
 
 LOGIN&REGISTER
+
 ![login](https://user-images.githubusercontent.com/77082399/120099375-52351400-c165-11eb-80d3-502ec2393c0c.png)
+
 ![register](https://user-images.githubusercontent.com/77082399/120099398-6da01f00-c165-11eb-91b7-f6d15989bdc8.png)
 
+
 DASBOARD
+
 ![dasboard](https://user-images.githubusercontent.com/77082399/120099420-86a8d000-c165-11eb-9df7-a8c98e06fe57.png)
