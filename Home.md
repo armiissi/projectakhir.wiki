@@ -5,20 +5,18 @@
 * Membuat roadmap.
 * Membuat low fidelity Prototype.
 
-
 ## Minggu kedua-kelima:
-* -Membuat ui design berdasarkan low fidelity prototype.
-* -Merancang login dan register
-* -Membuat produk
-
+* Membuat ui design berdasarkan low fidelity prototype.
+* Merancang login dan register
+* Membuat produk
 
 ## Minggu keenam-ketujuh:
-* -Penyelesaian produk
-* -Push ke github
+* Penyelesaian produk
+* Push ke github
 
 
 
-LOGIN&REGISTER
+``LOGIN&REGISTER
 
 ![login](https://user-images.githubusercontent.com/77082399/120099375-52351400-c165-11eb-80d3-502ec2393c0c.png)
 
