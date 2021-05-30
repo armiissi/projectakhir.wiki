@@ -1,25 +1,20 @@
 # Project Akhir Semester
 
 ## Minggu pertama :
--Membuat repositori baru di github.
--Membuat roadmap.
--Membuat low fidelity Prototype.
+* -Membuat repositori baru di github.
+* -Membuat roadmap.
+* -Membuat low fidelity Prototype.
 
 
-Minggu kedua-kelima:
-
--Membuat ui design berdasarkan low fidelity prototype.
-
--Merancang login dan register
-
--Membuat produk
+## Minggu kedua-kelima:
+* -Membuat ui design berdasarkan low fidelity prototype.
+* -Merancang login dan register
+* -Membuat produk
 
 
-Minggu keenam-ketujuh:
-
--Penyelesaian produk
-
--Push ke github
+## Minggu keenam-ketujuh:
+* -Penyelesaian produk
+* -Push ke github
 
 
 
