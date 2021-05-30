@@ -5,7 +5,7 @@ Minggu pertama :
 -Membuat roadmap.
 -Membuat low fidelity Prototype.
 
-Minggu kedua - kelima:
+Minggu kedua-kelima:
 -Membuat ui design berdasarkan low fidelity prototype.
 -Merancang login dan register
 -Membuat produk
